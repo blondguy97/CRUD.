@@ -125,9 +125,6 @@ function renderUsers() {
                     <p>City: ${user.city}</p>
                     <span>Email: ${user.email}</span>
                     <img src='${user.avatar}' alt='user-image'>
-
-                    <button data-user-id=${user.id} class='user-edit-btn' data-user-edit-btn>🛠️</button>
-
                     <button data-user-id=${user.id} class='user-remove-btn' data-user-remove-btn>❌</button>
                 </div>
             `)

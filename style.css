@@ -156,12 +156,6 @@ hr {
         margin-bottom: 20px;
     }
 
-    .user-edit-btn {
-        position: absolute;
-        top: 3px;
-        right: 42px;
-        cursor: pointer;
-    }
 
     .user-remove-btn {
         position: absolute;
