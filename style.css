@@ -30,7 +30,7 @@ body {
 }
 
 .title {
-    color: #fff;
+    color: #20222b;
     font-size: 42px;
     margin: 0;
 }
@@ -58,7 +58,8 @@ body {
 }
 
 .form-label {
-    color: #fff;
+    color: #20222b;
+    margin-bottom: 5px;
     font-size: 14px;
 }
 
@@ -97,8 +98,9 @@ hr {
     width: 100%;
     margin: 15px 0;
     height: 3px;
-    
+
 }
+
 .btn:hover {
     opacity: 0.9;
 }
@@ -113,9 +115,58 @@ hr {
     padding: 20px 0 50px 0;
     width: 100%;
     max-width: 1200px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     gap: 10px;
     flex-wrap: wrap;
+
+}
+
+.user-card {
+    border: 1px solid #2f2f2f;
+    border-radius: 5px;
+    padding: 15px 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    background: linear-gradient(180deg, #4d6f93 0%, #a84545a6 100%);
+    color: #fff;
+    position: relative;
+
+    h3 {
+        margin: 0;
+    }
+
+    img {
+        width: 100%;
+        object-fit: cover;
+        margin: 0;
+        height: 200px;
+        margin-top: auto;
+        display: block;
+    }
+
+    p {
+        margin: 5px 0;
+    }
+
+    span {
+        font-size: 12px;
+        margin-bottom: 20px;
+    }
+
+    .user-edit-btn {
+        position: absolute;
+        top: 3px;
+        right: 42px;
+        cursor: pointer;
+    }
+
+    .user-remove-btn {
+        position: absolute;
+        top: 3px;
+        right: 3px;
+        cursor: pointer;
+    }
 }
