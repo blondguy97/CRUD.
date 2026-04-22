@@ -25,9 +25,11 @@ async function removeUserAsync(userID) {
             return user.id !== removedUser.id
         })
 
+        const userName = removedUser.name;
+
         renderUsers();
 
-        alert('Пользователь успешно удален!')
+        alert(`Пользователь ${userName} удален!`)
     } catch (error) {
         console.error(`Ошибка при удалении пользователя: ${error.message}`)
     }
@@ -38,14 +40,12 @@ async function removeUserAsync(userID) {
 
 usersContainer.addEventListener('click', function (e) {
     if (e.target.hasAttribute('data-user-remove-btn')) {
-        console.log(e.target.dataset.userId);
 
         const isRemoveUser = confirm('Вы уверены что хотите удалить карточку пользователя?');
 
         if(isRemoveUser) {
             removeUserAsync(e.target.dataset.userId);
         }
-
     }
 })
 
@@ -84,7 +84,6 @@ async function getUsersAsync() {
 getUsersAsync();
 
 
-
 /* Создание нового пользователя */
 
 async function createNewUserAsync(newUserData) {
@@ -109,7 +108,6 @@ async function createNewUserAsync(newUserData) {
         console.error(`Ошибка при создании пользователя: ${error.message}`)
     }
 }
-
 
 
 /* Отрисовка пользователей */
